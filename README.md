@@ -1,13 +1,13 @@
-# 💰 Crypto Portfolio Micro-SaaS API
+# 💰 Crypto Portfolio API
 
-A **multi-user RESTful API** for managing crypto portfolios and calculating their **live USD value** using the CoinGecko API.  
+A **REST API** for managing crypto portfolios and calculating their **live USD value** using the CoinGecko API.  
 Built with **FastAPI**, **SQLite**, and **SQLAlchemy**.
 
 ---
 
 ## 🚀 Features
 
-- 👥 **Multi-user (SaaS-style)**  
+- 👥 **Multi-user**  
   - Create users (each user is like a customer/tenant)  
 - 💼 **Portfolio Management (ERP-style records)**  
   - Add crypto assets (BTC, ETH, SOL, etc.) per user  
@@ -40,7 +40,8 @@ crypto-portfolio-api/
 │── requirements.txt
 │── README.md
 │── .gitignore
-└── crypto_portfolio.db  (auto-created)
+└── crypto_portfolio.db  (auto-created, not committed)
+```
 
 ⚙️ Setup & Run
 1️⃣ Install dependencies
